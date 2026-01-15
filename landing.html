@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGen Dynamics | Company Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <div class="logo-icon">N</div>
+            <span class="logo-text">NexGen Dynamics</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Our Profile</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#message-us">Message Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="container">
+                <h1 id="welcome-title">Welcome To Website</h1>
+                <p class="hero-subtitle">Solusi Teknologi Terdepan untuk Bisnis Masa Depan.</p>
+                <div class="banner-container">
+                    <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1350&q=80" alt="Corporate Banner" class="main-banner">
+                </div>
+            </div>
+        </section>
+
+        <section id="profile" class="container">
+            <h2 class="section-title">Our Profile</h2>
+            <div class="profile-content">
+                <div class="profile-text">
+                    <h3>About the Company</h3>
+                    <p>NexGen Dynamics adalah firma teknologi yang berdedikasi untuk mendorong inovasi melalui AI dan otomatisasi. Sejak 2018, kami telah membantu ratusan klien bertransformasi secara digital.</p>
+                </div>
+                <div class="vision-mission">
+                    <div class="box">
+                        <h3>Visi</h3>
+                        <p>Menjadi katalisator transformasi digital global yang berkelanjutan.</p>
+                    </div>
+                    <div class="box">
+                        <h3>Misi</h3>
+                        <p>Memberikan solusi IT yang aman, efisien, dan berorientasi pada hasil nyata bagi setiap mitra bisnis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="headquarter" class="section-divider">
+            <div class="container">
+                <h2 class="section-title">Our Headquarter</h2>
+                <div class="hq-list">
+                    <div class="hq-item">
+                        <div class="circle-img" style="background-image: url('https://images.unsplash.com/photo-1662808792922-91e4c9a7b83a?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+                        <p>Jakarta</p>
+                    </div>
+                    <div class="hq-item">
+                        <div class="circle-img" style="background-image: url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=300&q=80');"></div>
+                        <p>Malaysia</p>
+                    </div>
+                    <div class="hq-item">
+                        <div class="circle-img" style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=300&q=80');"></div>
+                        <p>Australia</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="message-us" class="container">
+            <h2 class="section-title">Message Us</h2>
+            <div class="message-layout">
+                <div class="form-side">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <label>Nama</label>
+                            <span>:</span>
+                            <input type="text" id="name" required placeholder="Nama">
+                        </div>
+                        <div class="form-row">
+                            <label>Tanggal Lahir</label>
+                            <span>:</span>
+                            <input type="date" id="birthdate" required>
+                        </div>
+                        <div class="form-row">
+                            <label>Jenis Kelamin</label>
+                            <span>:</span>
+                            <div class="radio-group">
+                                <label><input type="radio" name="gender" value="Laki-Laki" checked> Laki-Laki</label>
+                                <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+                            </div>
+                        </div>
+                        <div class="form-row align-top">
+                            <label>Pesan</label>
+                            <span>:</span>
+                            <textarea id="message" rows="4" required placeholder="Pesan"></textarea>
+                        </div>
+                        <div class="form-row">
+                            <label></label>
+                            <span></span>
+                            <button type="submit" class="btn-submit">Submit</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="result-side">
+                    <div class="result-container" id="result-display">
+                        <p id="current-time">Current time : -</p>
+                        <div id="data-output" class="data-output">
+                            <p><strong>Nama :</strong> -</p>
+                            <p><strong>Tanggal Lahir :</strong> -</p>
+                            <p><strong>Jenis Kelamin :</strong> -</p>
+                            <p><strong>Pesan :</strong> -</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NexGen Dynamics. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
